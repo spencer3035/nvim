@@ -29,12 +29,31 @@ local config = {
         java = {
             compile = {
                 nullAnalysis = {
-                    mode = "interactive",
+                    nonnull = {
+                        "javax.annotation.Nonnull",
+                        "org.eclipse.jdt.annotation.NonNull",
+                        "org.springframework.lang.NonNull",
+                        "org.jspecify.annotations.NonNull"
+                    },
+                    nullable = {
+                        "javax.annotation.Nullable",
+                        "org.eclipse.jdt.annotation.Nullable",
+                        "org.springframework.lang.Nullable",
+                        "org.jspecify.annotations.Nullable"
+                    },
+                    nonnullbydefault = {
+                        "javax.annotation.ParametersAreNonnullByDefault",
+                        "org.eclipse.jdt.annotation.NonNullByDefault",
+                        "org.springframework.lang.NonNullApi",
+                        "org.jspecify.annotations.NullMarked"
+                    },
+                    mode = "automatic",
                 }
             },
             format = {},
         }
     }
 }
+-- :lua print(vim.inspect(vim.lsp.get_clients({name="jdtls"})[1].config.settings.java.compile.nullAnalysis))
 
 return config
