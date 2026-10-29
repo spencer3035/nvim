@@ -29,23 +29,11 @@ local config = {
         java = {
             compile = {
                 nullAnalysis = {
-                    nonnull = {
-                        "javax.annotation.Nonnull",
-                        "org.eclipse.jdt.annotation.NonNull",
-                        "org.springframework.lang.NonNull",
-                        "org.jspecify.annotations.NonNull"
+                    nonnullbydefault = {
+                        "org.jspecify.annotations.NullMarked"
                     },
                     nullable = {
-                        "javax.annotation.Nullable",
-                        "org.eclipse.jdt.annotation.Nullable",
-                        "org.springframework.lang.Nullable",
                         "org.jspecify.annotations.Nullable"
-                    },
-                    nonnullbydefault = {
-                        "javax.annotation.ParametersAreNonnullByDefault",
-                        "org.eclipse.jdt.annotation.NonNullByDefault",
-                        "org.springframework.lang.NonNullApi",
-                        "org.jspecify.annotations.NullMarked"
                     },
                     mode = "automatic",
                 }
