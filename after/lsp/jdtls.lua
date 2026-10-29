@@ -30,13 +30,18 @@ local config = {
             compile = {
                 nullAnalysis = {
                     nonnull = {
-                        "org.jspecify.annotations.NonNull"
+                        "org.jspecify.annotations.NonNull",
+                        "org.springframework.lang.NonNull",
+                        "lombok.NonNull"
                     },
                     nonnullbydefault = {
-                        "org.jspecify.annotations.NullMarked"
+                        "org.jspecify.annotations.NullMarked",
+                        "org.springframework.lang.NonNullApi",
+                        "org.springframework.lang.NonNullFields"
                     },
                     nullable = {
-                        "org.jspecify.annotations.Nullable"
+                        "org.jspecify.annotations.Nullable",
+                        "org.springframework.lang.Nullable"
                     },
                     mode = "automatic",
                 }
