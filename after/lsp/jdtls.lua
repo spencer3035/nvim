@@ -29,6 +29,9 @@ local config = {
         java = {
             compile = {
                 nullAnalysis = {
+                    nonnull = {
+                        "org.jspecify.annotations.NonNull"
+                    },
                     nonnullbydefault = {
                         "org.jspecify.annotations.NullMarked"
                     },
