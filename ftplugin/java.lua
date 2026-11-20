@@ -11,3 +11,5 @@ vim.keymap.set('n', '<leader>lf', function()
     vim.cmd('edit!')
     vim.api.nvim_win_set_cursor(0, cursor_pos)
 end, { buffer = true, desc = 'Format Java with google-java-format' })
+
+vim.opt_local.textwidth = 100;
