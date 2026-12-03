@@ -2,6 +2,24 @@
 
 -- Snippets for bash/sh
 return {
+    -- Expand shebang
+    s(
+        {
+            trig = ";#",
+            wordTrig = true,
+            snippetType = "autosnippet"
+        },
+        fmta(
+            [[
+            #!/usr/bin/env bash
+            set -ue
+            <stop>
+            ]],
+            {
+                stop = i(0),
+            }
+        )
+    ),
     -- Expand ";if" to full if statement
     s(
         {
@@ -21,6 +39,7 @@ return {
             }
         )
     ),
+    -- Expand for statement
     s(
         {
             trig = ";for",
